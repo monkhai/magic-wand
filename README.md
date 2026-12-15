@@ -62,4 +62,4 @@ If you change [project.yml](project.yml), run `xcodegen generate` from the repo 
 
 ## License
 
-No license has been added yet.
+MIT. See [LICENSE](LICENSE).
