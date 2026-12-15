@@ -1,0 +1,95 @@
+name: MagicWand
+options:
+  deploymentTarget:
+    iOS: '17.0'
+    macOS: '14.0'
+settings:
+  base:
+    SWIFT_OBJC_BRIDGING_HEADER: Shared/TLSKey.h
+    SWIFT_VERSION: '5.0'
+    MAGICWAND_BUNDLE_BASE: com.example.magicwand
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: '1.0'
+    CURRENT_PROJECT_VERSION: '2'
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  MagicWandPhone:
+    type: application
+    platform: iOS
+    sources: [Phone, Shared]
+    settings:
+      base:
+        PRODUCT_NAME: MagicWand
+        PRODUCT_BUNDLE_IDENTIFIER: $(MAGICWAND_BUNDLE_BASE).phone
+        TARGETED_DEVICE_FAMILY: '1,2'
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: MagicWand
+    info:
+      path: Phone-Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CADisableMinimumFrameDurationOnPhone: true
+        # TLS, key derivation and authenticated encryption use only Apple OS frameworks.
+        ITSAppUsesNonExemptEncryption: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIUserInterfaceStyle: Dark
+        UILaunchScreen:
+          UIColorName: LaunchBlack
+        NSLocalNetworkUsageDescription: MagicWand finds nearby Macs and sends trackpad and keyboard input over your local network.
+        NSBluetoothAlwaysUsageDescription: MagicWand uses Bluetooth to keep your Mac trackpad responsive through Wi-Fi pauses.
+        NSBonjourServices: [_magicwand._tcp, _mwinput._udp]
+    entitlements:
+      path: CloudKit.entitlements
+      properties:
+        com.apple.developer.icloud-container-identifiers: [iCloud.$(MAGICWAND_BUNDLE_BASE)]
+        com.apple.developer.icloud-services: [CloudKit]
+  MagicWandMac:
+    type: application
+    platform: macOS
+    sources: [Mac, Shared, Phone/Welcome/FoldedWand.png]
+    settings:
+      base:
+        PRODUCT_NAME: MagicWand
+        PRODUCT_BUNDLE_IDENTIFIER: $(MAGICWAND_BUNDLE_BASE).mac
+        GENERATE_INFOPLIST_FILE: YES
+        ENABLE_HARDENED_RUNTIME: YES
+    info:
+      path: Mac-Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.utilities
+        NSBluetoothAlwaysUsageDescription: MagicWand receives input from your connected iPhone or iPad over Bluetooth to reduce cursor pauses.
+        NSLocalNetworkUsageDescription: MagicWand receives trackpad and keyboard input from your iPhone or iPad over your local network.
+        NSBonjourServices: [_magicwand._tcp, _mwinput._udp]
+    entitlements:
+      path: CloudKit.entitlements
+      properties:
+        com.apple.developer.icloud-container-identifiers: [iCloud.$(MAGICWAND_BUNDLE_BASE)]
+        com.apple.developer.icloud-services: [CloudKit]
+  MagicWandUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: MagicWandPhone
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(MAGICWAND_BUNDLE_BASE).phone.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: MagicWandPhone
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+schemes:
+  MagicWandPhone:
+    build:
+      targets:
+        MagicWandPhone: all
+        MagicWandUITests: [test]
+    test:
+      targets: [MagicWandUITests]

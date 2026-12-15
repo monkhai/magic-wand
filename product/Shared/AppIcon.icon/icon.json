@@ -1,0 +1,14 @@
+{
+  "fill" : { "solid" : "extended-srgb:0.14510,0.14510,0.14510,1.00000" },
+  "groups" : [
+    {
+      "layers" : [
+        { "image-name" : "Wand.png", "name" : "Fan fold" }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0 },
+      "specular" : false,
+      "translucency" : { "enabled" : false, "value" : 0.5 }
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "iOS", "macOS" ] }
+}
