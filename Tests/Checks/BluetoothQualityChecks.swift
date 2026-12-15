@@ -1,8 +1,7 @@
 import Foundation
 
-// From the repository root (product/Checks/run.sh builds and runs these checks):
-// xcrun swiftc -swift-version 5 product/Mac/BluetoothDeliveryQuality.swift product/Checks/BluetoothQualityChecks.swift -o .build/checks/BluetoothQualityChecks
-// .build/checks/BluetoothQualityChecks [folders of saved captures, each with a mac.log, to replay]
+// Run the checks from the repository root with Tests/run.sh.
+// Optionally pass capture directories to .build/checks/BluetoothQualityChecks to replay saved mac.log files.
 @main enum BluetoothQualityChecks {
     private struct Sample {
         let time: UInt64

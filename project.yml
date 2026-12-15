@@ -16,7 +16,7 @@ targets:
   MagicWandPhone:
     type: application
     platform: iOS
-    sources: [Phone, Shared]
+    sources: [iOS, Shared]
     settings:
       base:
         PRODUCT_NAME: MagicWand
@@ -27,7 +27,7 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: MagicWand
     info:
-      path: Phone-Info.plist
+      path: iOS/Info.plist
       properties:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
@@ -43,14 +43,14 @@ targets:
         NSBluetoothAlwaysUsageDescription: MagicWand uses Bluetooth to keep your Mac trackpad responsive through Wi-Fi pauses.
         NSBonjourServices: [_magicwand._tcp, _mwinput._udp]
     entitlements:
-      path: CloudKit.entitlements
+      path: Shared/CloudKit.entitlements
       properties:
         com.apple.developer.icloud-container-identifiers: [iCloud.$(MAGICWAND_BUNDLE_BASE)]
         com.apple.developer.icloud-services: [CloudKit]
   MagicWandMac:
     type: application
     platform: macOS
-    sources: [Mac, Shared, Phone/Welcome/FoldedWand.png]
+    sources: [macOS, Shared]
     settings:
       base:
         PRODUCT_NAME: MagicWand
@@ -58,7 +58,7 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         ENABLE_HARDENED_RUNTIME: YES
     info:
-      path: Mac-Info.plist
+      path: macOS/Info.plist
       properties:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
@@ -68,14 +68,14 @@ targets:
         NSLocalNetworkUsageDescription: MagicWand receives trackpad and keyboard input from your iPhone or iPad over your local network.
         NSBonjourServices: [_magicwand._tcp, _mwinput._udp]
     entitlements:
-      path: CloudKit.entitlements
+      path: Shared/CloudKit.entitlements
       properties:
         com.apple.developer.icloud-container-identifiers: [iCloud.$(MAGICWAND_BUNDLE_BASE)]
         com.apple.developer.icloud-services: [CloudKit]
   MagicWandUITests:
     type: bundle.ui-testing
     platform: iOS
-    sources: [UITests]
+    sources: [Tests/UITests]
     dependencies:
       - target: MagicWandPhone
     settings:
@@ -93,3 +93,7 @@ schemes:
         MagicWandUITests: [test]
     test:
       targets: [MagicWandUITests]
+  MagicWandMac:
+    build:
+      targets:
+        MagicWandMac: all

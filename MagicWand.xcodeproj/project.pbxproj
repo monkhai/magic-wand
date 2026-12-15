@@ -1,0 +1,713 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17C87F881AF5AA8F4242603B /* RemoteKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAC7C1B14CD4C897BE32E5BE /* RemoteKeyboard.swift */; };
+		19FD868C94981996750EDD73 /* AccountTrust.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AFC2660854B65898FE121B7 /* AccountTrust.swift */; };
+		23CEA2F5FF96C100D1B8491A /* OrderedInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 722419B49B03563186DADF22 /* OrderedInput.swift */; };
+		317375316206C08747C9C84C /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = FCCC42FFC79F29C49A8C5869 /* AppIcon.icon */; };
+		36313C57D53C386DC6C68543 /* DirectMotionHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 194BC6BF2519F3F3AA97B8B1 /* DirectMotionHistory.swift */; };
+		383E6CD39C181E7E07E2670F /* MotionDelivery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5100BDDEF125B42D24FE597 /* MotionDelivery.swift */; };
+		3847D2A4BD8AC4483B23A18B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2F4E90C0C04424BAA5F9CFF1 /* PrivacyInfo.xcprivacy */; };
+		38A1E81491E971D50DF05182 /* TrackpadGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FB9DD5867559CDB01869396 /* TrackpadGesture.swift */; };
+		3A1644D3A52094751F3E771B /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8572BA42BD90D01240AA06 /* WelcomeView.swift */; };
+		3B82B8AEF4791135CC0A719B /* InputMotionBatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D92B499CAA6F4F5A9CFCA7CA /* InputMotionBatch.swift */; };
+		3DEB7C3324C8801017F7065F /* GestureGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 549B14A92486BA17B4EB5EEF /* GestureGuide.swift */; };
+		43111B72CB0F47A80065789E /* WelcomeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44139C56D1B53CA00E267657 /* WelcomeTests.swift */; };
+		4651F5215B68813E2012702D /* DirectLaneWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74AC76ED73D3AD225239060 /* DirectLaneWire.swift */; };
+		4B147FD1150416A23BC860E3 /* MagicWandMac.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1D6CF981DE1A9F044217177 /* MagicWandMac.swift */; };
+		4CA48A3F721EA41CF66B4FDD /* MotionSender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F79B8C43BD2C593C738BC8C /* MotionSender.swift */; };
+		4CFDFD595D5B908ED6B70DD2 /* InputBluetooth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672B7698A7AB09D9F63B086B /* InputBluetooth.swift */; };
+		534874C41DE4CE52A3EF59D1 /* DirectLaneClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7CAA9F41C6BB721945F3278 /* DirectLaneClient.swift */; };
+		538B267ECCDF0F29776065F2 /* FoldingWand.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 6F8AF04798A16A05B9FDD287 /* FoldingWand.mp4 */; };
+		61175EEC5A7D49232DE6679E /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = FCCC42FFC79F29C49A8C5869 /* AppIcon.icon */; };
+		6D91A485F0A2620864788BCA /* MacPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 963C12A7AAC4FE62E99F08DD /* MacPanel.swift */; };
+		6E5153542D196888A49DE0AD /* Marks.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4C3E90467149093094AEEAD4 /* Marks.xcassets */; };
+		74058E513AACE5D190742E3C /* RemotePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F467B375046E18928BE12F3 /* RemotePanel.swift */; };
+		777D2184082623E4A9B4AED6 /* DirectLaneWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74AC76ED73D3AD225239060 /* DirectLaneWire.swift */; };
+		7A3DB3C73B07B6E085D07F67 /* DirectLaneServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976C4286127D5B51DBCEFFF5 /* DirectLaneServer.swift */; };
+		820410D3AFAEE6F1C16E68AE /* TLSKey.m in Sources */ = {isa = PBXBuildFile; fileRef = 27D0F153BB6BE183D107C2AD /* TLSKey.m */; };
+		84C82C9F60346BFF72D24B4B /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E516CC9B44CBCA672CA7E73A /* PracticeView.swift */; };
+		85AC728E3A98ADC10CE7F51B /* MacReceiver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6ACED8FA940A6514227924 /* MacReceiver.swift */; };
+		86D38E6AEA970B93E5633EB7 /* ControlLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B4CC9E795F0DBF4396798D0 /* ControlLink.swift */; };
+		8FB93C6AF4F80FD6C08B2F28 /* InputBluetooth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672B7698A7AB09D9F63B086B /* InputBluetooth.swift */; };
+		974F20C1F0B3B5ED23314222 /* ConnectionPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4090258CF3C3423FD8724C32 /* ConnectionPrompt.swift */; };
+		97DC80B46AA3FC6C52FA2E29 /* FoldedWand.png in Resources */ = {isa = PBXBuildFile; fileRef = 58F1F669DBA49B1687FB1228 /* FoldedWand.png */; };
+		A545BB30817D45A47FE8C3DF /* InputMotionBatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D92B499CAA6F4F5A9CFCA7CA /* InputMotionBatch.swift */; };
+		A665741D12690D9C64F0953B /* PhoneRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2829AC212B4B0F5C8582DEA /* PhoneRemote.swift */; };
+		B288147315B38F661EB52607 /* AccountTrust.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AFC2660854B65898FE121B7 /* AccountTrust.swift */; };
+		B45E72269C83DDDECA0CF3EB /* TLSKey.m in Sources */ = {isa = PBXBuildFile; fileRef = 27D0F153BB6BE183D107C2AD /* TLSKey.m */; };
+		B558002C0546E66A2D435ACA /* MagicWandPhone.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E3679CB3C101DD81F85B30 /* MagicWandPhone.swift */; };
+		BADD85A208BEED02200F2AEC /* TouchSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD078DF131A3EC22151319C /* TouchSurface.swift */; };
+		BD02AB96C2BD2FB5D4EDF12B /* MacInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3263E1630D29333900340D30 /* MacInput.swift */; };
+		C247D1343723EC6D2C436EA4 /* ControlLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B4CC9E795F0DBF4396798D0 /* ControlLink.swift */; };
+		CD95B698906CCCA42825310F /* FoldedWand.png in Resources */ = {isa = PBXBuildFile; fileRef = 58F1F669DBA49B1687FB1228 /* FoldedWand.png */; };
+		D63558913792F4B017F198D3 /* BluetoothDeliveryQuality.swift in Sources */ = {isa = PBXBuildFile; fileRef = 101887CECCD85DB5582629F3 /* BluetoothDeliveryQuality.swift */; };
+		D74932941285AD6F6F24791C /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C059024C634434A4735DFD11 /* SetupView.swift */; };
+		D83B1A915F4B18958BF6D836 /* KeyInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2CF4883A10D84E83027966 /* KeyInput.swift */; };
+		DA0B7163FFADD6341AB9533E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2F4E90C0C04424BAA5F9CFF1 /* PrivacyInfo.xcprivacy */; };
+		DBD4A8C52491FED533F86C41 /* Launch.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A57029DF4476FAE1EE839506 /* Launch.xcassets */; };
+		DE04F13E0FCD4141F7AAA2DE /* DirectLane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052B6AB0B89EA510857EB663 /* DirectLane.swift */; };
+		E679F5B9C364421B4E68969B /* DirectMotionHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 194BC6BF2519F3F3AA97B8B1 /* DirectMotionHistory.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7F253F1C0594D27B6D35CF6A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 22AD54F70EF4036DE2292D47 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AB676BD39C4762362C670F2;
+			remoteInfo = MagicWandPhone;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0113CF4EC266D5B1174B4B3A /* MagicWandMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MagicWandMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		052B6AB0B89EA510857EB663 /* DirectLane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectLane.swift; sourceTree = "<group>"; };
+		0B4CC9E795F0DBF4396798D0 /* ControlLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlLink.swift; sourceTree = "<group>"; };
+		0D8572BA42BD90D01240AA06 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		0F467B375046E18928BE12F3 /* RemotePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemotePanel.swift; sourceTree = "<group>"; };
+		101887CECCD85DB5582629F3 /* BluetoothDeliveryQuality.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothDeliveryQuality.swift; sourceTree = "<group>"; };
+		17A78380AB2835BC08A86165 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		194BC6BF2519F3F3AA97B8B1 /* DirectMotionHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectMotionHistory.swift; sourceTree = "<group>"; };
+		1B4EFBFD051095BFB674A09E /* CloudKit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CloudKit.entitlements; sourceTree = "<group>"; };
+		27D0F153BB6BE183D107C2AD /* TLSKey.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TLSKey.m; sourceTree = "<group>"; };
+		2F4E90C0C04424BAA5F9CFF1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3263E1630D29333900340D30 /* MacInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacInput.swift; sourceTree = "<group>"; };
+		3FB9DD5867559CDB01869396 /* TrackpadGesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadGesture.swift; sourceTree = "<group>"; };
+		4090258CF3C3423FD8724C32 /* ConnectionPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionPrompt.swift; sourceTree = "<group>"; };
+		44139C56D1B53CA00E267657 /* WelcomeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeTests.swift; sourceTree = "<group>"; };
+		46A1F0BD160E2BEE9833D232 /* TLSKey.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TLSKey.h; sourceTree = "<group>"; };
+		4C3E90467149093094AEEAD4 /* Marks.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Marks.xcassets; sourceTree = "<group>"; };
+		549B14A92486BA17B4EB5EEF /* GestureGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureGuide.swift; sourceTree = "<group>"; };
+		58F1F669DBA49B1687FB1228 /* FoldedWand.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = FoldedWand.png; sourceTree = "<group>"; };
+		672B7698A7AB09D9F63B086B /* InputBluetooth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputBluetooth.swift; sourceTree = "<group>"; };
+		6F8AF04798A16A05B9FDD287 /* FoldingWand.mp4 */ = {isa = PBXFileReference; path = FoldingWand.mp4; sourceTree = "<group>"; };
+		722419B49B03563186DADF22 /* OrderedInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderedInput.swift; sourceTree = "<group>"; };
+		7955CF5B7AB768AAA79C36EF /* MagicWandUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MagicWandUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E6ACED8FA940A6514227924 /* MacReceiver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacReceiver.swift; sourceTree = "<group>"; };
+		8F79B8C43BD2C593C738BC8C /* MotionSender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionSender.swift; sourceTree = "<group>"; };
+		963C12A7AAC4FE62E99F08DD /* MacPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacPanel.swift; sourceTree = "<group>"; };
+		976C4286127D5B51DBCEFFF5 /* DirectLaneServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectLaneServer.swift; sourceTree = "<group>"; };
+		9AFC2660854B65898FE121B7 /* AccountTrust.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountTrust.swift; sourceTree = "<group>"; };
+		A0E3679CB3C101DD81F85B30 /* MagicWandPhone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicWandPhone.swift; sourceTree = "<group>"; };
+		A5100BDDEF125B42D24FE597 /* MotionDelivery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionDelivery.swift; sourceTree = "<group>"; };
+		A57029DF4476FAE1EE839506 /* Launch.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Launch.xcassets; sourceTree = "<group>"; };
+		A7CAA9F41C6BB721945F3278 /* DirectLaneClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectLaneClient.swift; sourceTree = "<group>"; };
+		B1D6CF981DE1A9F044217177 /* MagicWandMac.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicWandMac.swift; sourceTree = "<group>"; };
+		B2829AC212B4B0F5C8582DEA /* PhoneRemote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneRemote.swift; sourceTree = "<group>"; };
+		BB2CF4883A10D84E83027966 /* KeyInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyInput.swift; sourceTree = "<group>"; };
+		BCD078DF131A3EC22151319C /* TouchSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchSurface.swift; sourceTree = "<group>"; };
+		C059024C634434A4735DFD11 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		C2DCDF5384B787B3E2E767A0 /* MagicWandPhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MagicWandPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D92B499CAA6F4F5A9CFCA7CA /* InputMotionBatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputMotionBatch.swift; sourceTree = "<group>"; };
+		DAC7C1B14CD4C897BE32E5BE /* RemoteKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteKeyboard.swift; sourceTree = "<group>"; };
+		DF6F694563DDC053CEB2696A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E516CC9B44CBCA672CA7E73A /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
+		F74AC76ED73D3AD225239060 /* DirectLaneWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectLaneWire.swift; sourceTree = "<group>"; };
+		FCCC42FFC79F29C49A8C5869 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1E1F1808B2C2FB62CE79E38F /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				9AFC2660854B65898FE121B7 /* AccountTrust.swift */,
+				1B4EFBFD051095BFB674A09E /* CloudKit.entitlements */,
+				0B4CC9E795F0DBF4396798D0 /* ControlLink.swift */,
+				F74AC76ED73D3AD225239060 /* DirectLaneWire.swift */,
+				194BC6BF2519F3F3AA97B8B1 /* DirectMotionHistory.swift */,
+				672B7698A7AB09D9F63B086B /* InputBluetooth.swift */,
+				D92B499CAA6F4F5A9CFCA7CA /* InputMotionBatch.swift */,
+				2F4E90C0C04424BAA5F9CFF1 /* PrivacyInfo.xcprivacy */,
+				46A1F0BD160E2BEE9833D232 /* TLSKey.h */,
+				27D0F153BB6BE183D107C2AD /* TLSKey.m */,
+				FAAEB29140AD14F5FB94CAFB /* Resources */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		842FEC04BD103E0088EACE3B = {
+			isa = PBXGroup;
+			children = (
+				D6BF7A933EC9B3394CE21CA2 /* iOS */,
+				ACCEC74F52A1152B033F1007 /* macOS */,
+				1E1F1808B2C2FB62CE79E38F /* Shared */,
+				B012B292D90BCBCF58585A0B /* UITests */,
+				9D71BE4F5FC978A638400CBA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9D71BE4F5FC978A638400CBA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0113CF4EC266D5B1174B4B3A /* MagicWandMac.app */,
+				C2DCDF5384B787B3E2E767A0 /* MagicWandPhone.app */,
+				7955CF5B7AB768AAA79C36EF /* MagicWandUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A4EB1782AC7CE601110729DF /* Welcome */ = {
+			isa = PBXGroup;
+			children = (
+				6F8AF04798A16A05B9FDD287 /* FoldingWand.mp4 */,
+				549B14A92486BA17B4EB5EEF /* GestureGuide.swift */,
+				E516CC9B44CBCA672CA7E73A /* PracticeView.swift */,
+				C059024C634434A4735DFD11 /* SetupView.swift */,
+				0D8572BA42BD90D01240AA06 /* WelcomeView.swift */,
+			);
+			path = Welcome;
+			sourceTree = "<group>";
+		};
+		ACCEC74F52A1152B033F1007 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				101887CECCD85DB5582629F3 /* BluetoothDeliveryQuality.swift */,
+				976C4286127D5B51DBCEFFF5 /* DirectLaneServer.swift */,
+				17A78380AB2835BC08A86165 /* Info.plist */,
+				3263E1630D29333900340D30 /* MacInput.swift */,
+				963C12A7AAC4FE62E99F08DD /* MacPanel.swift */,
+				8E6ACED8FA940A6514227924 /* MacReceiver.swift */,
+				B1D6CF981DE1A9F044217177 /* MagicWandMac.swift */,
+				4C3E90467149093094AEEAD4 /* Marks.xcassets */,
+				A5100BDDEF125B42D24FE597 /* MotionDelivery.swift */,
+				722419B49B03563186DADF22 /* OrderedInput.swift */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		B012B292D90BCBCF58585A0B /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				44139C56D1B53CA00E267657 /* WelcomeTests.swift */,
+			);
+			name = UITests;
+			path = Tests/UITests;
+			sourceTree = "<group>";
+		};
+		D6BF7A933EC9B3394CE21CA2 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				4090258CF3C3423FD8724C32 /* ConnectionPrompt.swift */,
+				052B6AB0B89EA510857EB663 /* DirectLane.swift */,
+				A7CAA9F41C6BB721945F3278 /* DirectLaneClient.swift */,
+				DF6F694563DDC053CEB2696A /* Info.plist */,
+				BB2CF4883A10D84E83027966 /* KeyInput.swift */,
+				A57029DF4476FAE1EE839506 /* Launch.xcassets */,
+				A0E3679CB3C101DD81F85B30 /* MagicWandPhone.swift */,
+				8F79B8C43BD2C593C738BC8C /* MotionSender.swift */,
+				B2829AC212B4B0F5C8582DEA /* PhoneRemote.swift */,
+				DAC7C1B14CD4C897BE32E5BE /* RemoteKeyboard.swift */,
+				0F467B375046E18928BE12F3 /* RemotePanel.swift */,
+				BCD078DF131A3EC22151319C /* TouchSurface.swift */,
+				3FB9DD5867559CDB01869396 /* TrackpadGesture.swift */,
+				A4EB1782AC7CE601110729DF /* Welcome */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		FAAEB29140AD14F5FB94CAFB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FCCC42FFC79F29C49A8C5869 /* AppIcon.icon */,
+				58F1F669DBA49B1687FB1228 /* FoldedWand.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2B591995B6BBFE9900F47BDB /* MagicWandMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0F5C2FC01F8C81E24B51F3E /* Build configuration list for PBXNativeTarget "MagicWandMac" */;
+			buildPhases = (
+				1D7C1190F384A81B21CBF220 /* Sources */,
+				B71A2407854E41C6F689BF22 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MagicWandMac;
+			packageProductDependencies = (
+			);
+			productName = MagicWandMac;
+			productReference = 0113CF4EC266D5B1174B4B3A /* MagicWandMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4AB676BD39C4762362C670F2 /* MagicWandPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7BABEAD15218D4C6A45C68D0 /* Build configuration list for PBXNativeTarget "MagicWandPhone" */;
+			buildPhases = (
+				CF02DBB09DD0481357A173D8 /* Sources */,
+				FEFE2571C52199F84238C2A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MagicWandPhone;
+			packageProductDependencies = (
+			);
+			productName = MagicWandPhone;
+			productReference = C2DCDF5384B787B3E2E767A0 /* MagicWandPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C91B5E9F0D8E9CA5D621EE81 /* MagicWandUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65C5DF01526ECC8A224F7DD8 /* Build configuration list for PBXNativeTarget "MagicWandUITests" */;
+			buildPhases = (
+				5257109238D8E0E3F1C6C5AE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83A1193350C890BE35241A96 /* PBXTargetDependency */,
+			);
+			name = MagicWandUITests;
+			packageProductDependencies = (
+			);
+			productName = MagicWandUITests;
+			productReference = 7955CF5B7AB768AAA79C36EF /* MagicWandUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		22AD54F70EF4036DE2292D47 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2B591995B6BBFE9900F47BDB = {
+						ProvisioningStyle = Automatic;
+					};
+					4AB676BD39C4762362C670F2 = {
+						ProvisioningStyle = Automatic;
+					};
+					C91B5E9F0D8E9CA5D621EE81 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 4AB676BD39C4762362C670F2;
+					};
+				};
+			};
+			buildConfigurationList = 341121B05FB01FD11E5F7187 /* Build configuration list for PBXProject "MagicWand" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 842FEC04BD103E0088EACE3B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9D71BE4F5FC978A638400CBA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4AB676BD39C4762362C670F2 /* MagicWandPhone */,
+				2B591995B6BBFE9900F47BDB /* MagicWandMac */,
+				C91B5E9F0D8E9CA5D621EE81 /* MagicWandUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B71A2407854E41C6F689BF22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				317375316206C08747C9C84C /* AppIcon.icon in Resources */,
+				CD95B698906CCCA42825310F /* FoldedWand.png in Resources */,
+				6E5153542D196888A49DE0AD /* Marks.xcassets in Resources */,
+				3847D2A4BD8AC4483B23A18B /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEFE2571C52199F84238C2A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61175EEC5A7D49232DE6679E /* AppIcon.icon in Resources */,
+				97DC80B46AA3FC6C52FA2E29 /* FoldedWand.png in Resources */,
+				538B267ECCDF0F29776065F2 /* FoldingWand.mp4 in Resources */,
+				DBD4A8C52491FED533F86C41 /* Launch.xcassets in Resources */,
+				DA0B7163FFADD6341AB9533E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D7C1190F384A81B21CBF220 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B288147315B38F661EB52607 /* AccountTrust.swift in Sources */,
+				D63558913792F4B017F198D3 /* BluetoothDeliveryQuality.swift in Sources */,
+				C247D1343723EC6D2C436EA4 /* ControlLink.swift in Sources */,
+				7A3DB3C73B07B6E085D07F67 /* DirectLaneServer.swift in Sources */,
+				777D2184082623E4A9B4AED6 /* DirectLaneWire.swift in Sources */,
+				36313C57D53C386DC6C68543 /* DirectMotionHistory.swift in Sources */,
+				8FB93C6AF4F80FD6C08B2F28 /* InputBluetooth.swift in Sources */,
+				3B82B8AEF4791135CC0A719B /* InputMotionBatch.swift in Sources */,
+				BD02AB96C2BD2FB5D4EDF12B /* MacInput.swift in Sources */,
+				6D91A485F0A2620864788BCA /* MacPanel.swift in Sources */,
+				85AC728E3A98ADC10CE7F51B /* MacReceiver.swift in Sources */,
+				4B147FD1150416A23BC860E3 /* MagicWandMac.swift in Sources */,
+				383E6CD39C181E7E07E2670F /* MotionDelivery.swift in Sources */,
+				23CEA2F5FF96C100D1B8491A /* OrderedInput.swift in Sources */,
+				820410D3AFAEE6F1C16E68AE /* TLSKey.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5257109238D8E0E3F1C6C5AE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43111B72CB0F47A80065789E /* WelcomeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF02DBB09DD0481357A173D8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19FD868C94981996750EDD73 /* AccountTrust.swift in Sources */,
+				974F20C1F0B3B5ED23314222 /* ConnectionPrompt.swift in Sources */,
+				86D38E6AEA970B93E5633EB7 /* ControlLink.swift in Sources */,
+				DE04F13E0FCD4141F7AAA2DE /* DirectLane.swift in Sources */,
+				534874C41DE4CE52A3EF59D1 /* DirectLaneClient.swift in Sources */,
+				4651F5215B68813E2012702D /* DirectLaneWire.swift in Sources */,
+				E679F5B9C364421B4E68969B /* DirectMotionHistory.swift in Sources */,
+				3DEB7C3324C8801017F7065F /* GestureGuide.swift in Sources */,
+				4CFDFD595D5B908ED6B70DD2 /* InputBluetooth.swift in Sources */,
+				A545BB30817D45A47FE8C3DF /* InputMotionBatch.swift in Sources */,
+				D83B1A915F4B18958BF6D836 /* KeyInput.swift in Sources */,
+				B558002C0546E66A2D435ACA /* MagicWandPhone.swift in Sources */,
+				4CA48A3F721EA41CF66B4FDD /* MotionSender.swift in Sources */,
+				A665741D12690D9C64F0953B /* PhoneRemote.swift in Sources */,
+				84C82C9F60346BFF72D24B4B /* PracticeView.swift in Sources */,
+				17C87F881AF5AA8F4242603B /* RemoteKeyboard.swift in Sources */,
+				74058E513AACE5D190742E3C /* RemotePanel.swift in Sources */,
+				D74932941285AD6F6F24791C /* SetupView.swift in Sources */,
+				B45E72269C83DDDECA0CF3EB /* TLSKey.m in Sources */,
+				BADD85A208BEED02200F2AEC /* TouchSurface.swift in Sources */,
+				38A1E81491E971D50DF05182 /* TrackpadGesture.swift in Sources */,
+				3A1644D3A52094751F3E771B /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		83A1193350C890BE35241A96 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4AB676BD39C4762362C670F2 /* MagicWandPhone */;
+			targetProxy = 7F253F1C0594D27B6D35CF6A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1DCBC5ADC33EC39F5D488E17 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MAGICWAND_BUNDLE_BASE = com.example.magicwand;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/TLSKey.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		469BDEEB47361579880E8CD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MAGICWAND_BUNDLE_BASE).phone.uitests";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MagicWandPhone;
+			};
+			name = Debug;
+		};
+		535EA9010C07255CBEF4E5D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MAGICWAND_BUNDLE_BASE = com.example.magicwand;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/TLSKey.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		66AC49BB51247B9CC5A62F76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shared/CloudKit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MagicWand;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MAGICWAND_BUNDLE_BASE).phone";
+				PRODUCT_NAME = MagicWand;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		68B0A327F68BC3774EDFF568 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shared/CloudKit.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MAGICWAND_BUNDLE_BASE).mac";
+				PRODUCT_NAME = MagicWand;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7D29A9A5E0E69934FDEAD20B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MAGICWAND_BUNDLE_BASE).phone.uitests";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MagicWandPhone;
+			};
+			name = Release;
+		};
+		F473E997F6E2784F8050BEFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shared/CloudKit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MagicWand;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MAGICWAND_BUNDLE_BASE).phone";
+				PRODUCT_NAME = MagicWand;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F6D268D0FB4A615B004FAE13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shared/CloudKit.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MAGICWAND_BUNDLE_BASE).mac";
+				PRODUCT_NAME = MagicWand;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		341121B05FB01FD11E5F7187 /* Build configuration list for PBXProject "MagicWand" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				535EA9010C07255CBEF4E5D0 /* Debug */,
+				1DCBC5ADC33EC39F5D488E17 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		65C5DF01526ECC8A224F7DD8 /* Build configuration list for PBXNativeTarget "MagicWandUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				469BDEEB47361579880E8CD3 /* Debug */,
+				7D29A9A5E0E69934FDEAD20B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7BABEAD15218D4C6A45C68D0 /* Build configuration list for PBXNativeTarget "MagicWandPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F473E997F6E2784F8050BEFF /* Debug */,
+				66AC49BB51247B9CC5A62F76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D0F5C2FC01F8C81E24B51F3E /* Build configuration list for PBXNativeTarget "MagicWandMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				68B0A327F68BC3774EDFF568 /* Debug */,
+				F6D268D0FB4A615B004FAE13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 22AD54F70EF4036DE2292D47 /* Project object */;
+}

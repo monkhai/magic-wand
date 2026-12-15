@@ -1,11 +1,6 @@
 import Foundation
 
-// From the repository root, using the same TLS shim as the product
-// (product/Checks/run.sh builds and runs all four checks):
-// mkdir -p .build/checks
-// xcrun clang -fobjc-arc -c product/Shared/TLSKey.m -o .build/checks/TLSKey.o
-// xcrun swiftc -swift-version 5 -import-objc-header product/Shared/TLSKey.h product/Shared/{ControlLink,InputMotionBatch}.swift product/Phone/MotionSender.swift product/Mac/OrderedInput.swift product/Checks/InputOrderingChecks.swift .build/checks/TLSKey.o -o .build/checks/InputOrderingChecks
-// .build/checks/InputOrderingChecks
+// Run the checks from the repository root with Tests/run.sh.
 @main enum InputOrderingChecks {
     /// The handshake as builds before the protocol version sent it.
     private enum UnversionedHandshake: Codable {
