@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://magic-wand.monkhai.dev/"><img src="docs/images/website.png" width="120" alt="Website"></a>
   <a href="https://magic-wand.monkhai.dev/downloads/MagicWand-1.0.zip"><img src="docs/images/mac.png" width="188" alt="Download for Mac"></a>
-  <a href="https://magic-wand.monkhai.dev/#download"><img src="docs/images/store.png" width="225" alt="App Store (coming soon)"></a>
+  <a href="https://apps.apple.com/us/app/magicwand-trackpad-for-mac/id6847561129"><img src="docs/images/store.png" width="128" alt="App Store"></a>
 </p>
 
 ## How it works

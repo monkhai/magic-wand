@@ -163,7 +163,7 @@ async function draw({ images, font }) {
   const circle = 'M9 1.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 1 1 0-15Z'
   button('website', 'Website', circle + 'M1.5 9h15M9 1.5c-4 4-4 11 0 15c4-4 4-11 0-15', 120, '#282827', '#fcfbf9')
   button('mac', 'Download for Mac', 'M9 1v10m-4-4 4 4 4-4M2 11v3q0 2 2 2h10q2 0 2-2v-3', 188, '#e6ddcc', '#201f1c')
-  button('store', 'App Store (coming soon)', circle + 'M9 5v4l3 2', 225, '#282827', '#e5e2dd')
+  button('store', 'App Store', 'M4 14L14 4M5.5 4H14v8.5', 128, '#282827', '#e5e2dd')
   return pngs
 }
 
